@@ -1,0 +1,6 @@
+@baseUrl = http://localhost:3333
+
+# @name get_employee_time_balance
+
+GET {{baseUrl}}/employees/time-balance?email=adam.lopes@digitalbot.com.br&startDate=2026-02-12&endDate=2026-02-12
+Content-Type: application/json
